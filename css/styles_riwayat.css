@@ -1,0 +1,26 @@
+.section-title {
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 30px;
+        color: #fff;
+        text-align: center;
+        text-transform: uppercase;
+    }
+    .card-custom {
+        background: #fff;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        padding: 20px;
+    }
+    .badge {
+        font-size: 0.9rem;
+        padding: 5px 10px;
+        border-radius: 8px;
+    }
+
+    .badge {
+    font-size: 0.85rem;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+

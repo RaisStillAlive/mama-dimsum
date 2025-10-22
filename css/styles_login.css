@@ -1,0 +1,211 @@
+/* Mengatur font global dan menghilangkan margin default */
+body {
+    font-family: 'Inter', sans-serif; /* Menggunakan font Inter */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Memastikan body mengisi seluruh tinggi viewport */
+    background-color: #f4f4f4; /* Warna fallback */
+    overflow: hidden; /* Mencegah scrollbar jika gambar terlalu besar */
+}
+
+/* Kontainer utama yang akan memiliki gambar background */
+.login-container {
+    background-image: url("../assets/img_index/dimsum-bg.jpg"); /* Gambar background default Anda */
+    background-size: cover; /* Memastikan gambar menutupi seluruh area */
+    background-position: center; /* Memposisikan gambar di tengah */
+    background-repeat: no-repeat; /* Mencegah pengulangan gambar */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Memastikan kontainer mengisi seluruh tinggi viewport */
+    width: 100vw; /* Memastikan kontainer mengisi seluruh lebar viewport */
+    transition: background-image 0.5s ease-in-out; /* Animasi transisi saat gambar berubah */
+}
+
+
+/* Kotak login */
+.login-box {
+    background-color: rgba(0, 0, 0, 0.8); /* Latar belakang transparan gelap */
+    color: white;
+    padding: 40px; /* Padding lebih besar */
+    border-radius: 12px; /* Sudut lebih membulat */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6); /* Bayangan lebih menonjol */
+    width: 380px; /* Lebar kotak login */
+    max-width: 90%; /* Memastikan responsif pada layar kecil */
+    text-align: center; /* Teks di tengah */
+    backdrop-filter: blur(5px); /* Efek blur pada background di belakang kotak */
+    -webkit-backdrop-filter: blur(5px); /* Untuk kompatibilitas Safari */
+}
+
+.login-box h2 {
+    margin-bottom: 15px;
+    font-size: 2.2em; /* Ukuran judul lebih besar */
+    font-weight: 700; /* Tebal */
+    color: #f0f0f0;
+}
+
+.login-box p {
+    color: #ccc;
+    margin-bottom: 30px;
+    font-size: 1.1em;
+}
+
+/* Grup input (label + input) */
+.input-group {
+    margin-bottom: 25px; /* Jarak antar grup input */
+    text-align: left; /* Teks label rata kiri */
+}
+
+.input-group label {
+    display: block;
+    color: #eee;
+    margin-bottom: 8px; /* Jarak antara label dan input */
+    font-weight: 600;
+    font-size: 0.95em;
+}
+
+/* Styling untuk input teks dan textarea */
+.input-group input,
+.input-group textarea { /* Menambahkan textarea di sini */
+    width: calc(100% - 24px); /* Lebar input dengan padding */
+    padding: 12px;
+    border: 1px solid #555;
+    border-radius: 6px; /* Sudut input lebih membulat */
+    background-color: #333;
+    color: white;
+    box-sizing: border-box; /* Memastikan padding tidak menambah lebar */
+    font-size: 1em;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus { /* Menambahkan textarea di sini */
+    border-color: #66b3ff; /* Warna border saat fokus */
+    background-color: #444;
+    outline: none; /* Menghilangkan outline default browser */
+}
+
+/* Menghilangkan resize handle pada textarea */
+.input-group textarea {
+    resize: vertical; /* Hanya izinkan resize vertikal, atau 'none' untuk melarang semua */
+    min-height: 80px; /* Tinggi minimum untuk textarea */
+    max-height: 150px; /* Tinggi maksimum untuk textarea */
+}
+
+
+/* Link lupa kata sandi */
+.forgot-password {
+    display: block;
+    text-align: right;
+    color: #bbb;
+    font-size: 0.9em;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: color 0.3s ease;
+}
+
+.forgot-password:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* Tombol LOGIN */
+.login-box button {
+    width: 100%;
+    padding: 15px;
+    background-color: #007bff; /* Warna biru */
+    color: white;
+    border: none;
+    border-radius: 8px; /* Sudut tombol lebih membulat */
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    letter-spacing: 1px;
+}
+
+.login-box button:hover {
+    background-color: #0056b3; /* Warna biru lebih gelap saat hover */
+    transform: translateY(-2px); /* Efek sedikit naik */
+}
+
+.login-box button:active {
+    transform: translateY(0); /* Kembali ke posisi semula saat diklik */
+}
+
+/* Bagian login sosial media */
+.social-login {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Jarak antar ikon sosial */
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.social-icon {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 45px; /* Ukuran ikon */
+    height: 45px;
+    border-radius: 50%; /* Bentuk lingkaran */
+    background-color: #444;
+    color: white;
+    text-decoration: none;
+    font-size: 1.3em;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.social-icon.facebook { background-color: #3b5998; }
+.social-icon.twitter { background-color: #00acee; }
+.social-icon.google { background-color: #db4437; }
+
+.social-icon:hover {
+    transform: translateY(-3px); /* Efek sedikit naik saat hover */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.social-icon.facebook:hover { background-color: #2d4373; }
+.social-icon.twitter:hover { background-color: #0088cc; }
+.social-icon.google:hover { background-color: #c23321; }
+
+
+/* Link daftar */
+.signup-link {
+    text-align: center;
+    margin-top: 30px;
+    color: #bbb;
+    font-size: 1em;
+}
+
+.signup-link a {
+    color: #007bff; /* Warna link daftar */
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.signup-link a:hover {
+    color: #66b3ff;
+    text-decoration: underline;
+}
+
+/* Responsif untuk layar lebih kecil */
+@media (max-width: 600px) {
+    .login-box {
+        padding: 30px;
+        width: 95%;
+    }
+
+    .login-box h2 {
+        font-size: 1.8em;
+    }
+
+    .login-box p {
+        font-size: 0.95em;
+    }
+}
